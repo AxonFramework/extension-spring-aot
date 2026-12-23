@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> ## 📦 This repository is archived
+>
+> The Framework development team at Axoniq has decided to no longer actively maintain this extension.
+> As such, there's no equivalent that supports more recent versions of Axon- or Axoniq Framework, starting from 5.0.0 onward, at this point in time
+> If you are a heavy Spring AoT user and looking to upgrade to Axon(iq) Framework 5, be sure to reach out to the Framework development team by, for example, posting a request on our [forum](https://discuss.axoniq.io/).
+> Based on user input, there's a high chance this extension may return, as part of Axon Framework directly, next to the Spring and Spring Boot modules.
+
 # Axon Framework - Spring Ahead of Time Extension
 
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.axonframework.extensions.spring-aot/axon-spring-aot/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.axonframework.extensions.spring-aot/axon-spring-aot/)
